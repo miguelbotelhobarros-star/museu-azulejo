@@ -1,0 +1,111 @@
+import type { CategoriaFonte } from "../tipos";
+
+// Categorias ligadas ao universo do azulejo e ao Museu Nacional do Azulejo.
+// Níveis: [Comum, Pouco comum, Rara, Muito rara, Extraordinária] — estimativas iniciais.
+
+export const azulejo: CategoriaFonte[] = [
+  {
+    id: "termos-azulejaria",
+    nome: "Técnicas e termos da azulejaria",
+    tema: "azulejo",
+    dificuldade: 3,
+    regra: "Técnicas de fabrico e decoração, tipos de azulejo e palavras do vocabulário da azulejaria.",
+    exemplo: "«Corda-seca» é uma técnica; «cercadura» é um tipo de moldura.",
+    respostas: [
+      "Azulejo;Padrão;Painel;Vidrado;Faiança",
+      "Corda-seca;Aresta;Majólica;Esmalte;Cercadura;Barra;Friso;Figura avulsa;Registo;Azulejo de padrão;Azul cobalto=Cobalto;Cozedura;Forno;Chacota;Biscoito;Pintura a pincel;Estampilha;Hispano-mourisco=Azulejo hispano-mourisco;Mudéjar",
+      "Alicatado;Enxaquetado;Xadrez;Ponta de diamante;Albarrada;Tapete;Silhar;Rodapé;Lambril;Emolduramento;Molde;Decalcomania;Estampagem;Relevo;Azulejo relevado;Estanho;Óxido de estanho;Óxido de cobalto;Manganês;Óxido de manganês;Antimónio;Vidrado estanífero;Engobe;Monocromia;Policromia;Azul e branco;Ciclo dos mestres;Grande produção joanina;Rocaille;Pombalino=Azulejo pombalino;Fachada azulejada;Azulejo de fachada;Arte nova;Art déco;Quadrícula;Módulo;Cartela;Enrolamentos;Grotesco;Brutesco;Laçaria;Florão;Acanto;Pássaros e flores;Caravela;Navio",
+      "Quarto de padrão;Padrão 2x2;Padrão 4x4;Padrão 6x6;Padrão 12x12;Meio-azulejo;Pó de pedra;Faiança fina;Barro vermelho;Pasta;Prensagem;Vidragem;Vidrado de chumbo;Vidrado alcalino;Pigmento;Pincel de cabelo;Picotado;Desenho preparatório;Cartão;Arranque;Remate;Cimalha;Pilastra;Lésene;Gomil;Jarra;Concheado;Festão;Putto=Putti;Querubim;Medalhão;Paisagem;Cena galante;Cena de caça;Cena bíblica;Hagiográfico;Registo de santo;Painel votivo;Azulejo heráldico;Brasão;Assinatura;Marca de fábrica;Lacuna;Conservação;Restauro;Destacamento;Consolidação;Reintegração;Argamassa;Assentamento",
+      "Corda-seca de sulcos;Azulejo de aresta viva;Malhado;Esponjado;Pintura a esponja;Estampilhado;Mosaico mudéjar;Ladrilho;Enxaquetado diagonal;Fingido de mármore;Azulejo de figura avulsa holandês;Delft;Talavera;Sevilha;Manises;Faiança de Delft",
+    ],
+  },
+  {
+    id: "artistas-azulejo",
+    nome: "Artistas do azulejo",
+    tema: "azulejo",
+    dificuldade: 3,
+    regra: "Pintores de azulejo, ceramistas e artistas que fizeram obras em azulejo em Portugal, de qualquer época.",
+    exemplo: "Maria Keil desenhou azulejos para o Metro de Lisboa.",
+    respostas: [
+      "Rafael Bordalo Pinheiro=Bordalo Pinheiro=Rafael Bordallo Pinheiro=Bordallo Pinheiro;Maria Keil;Jorge Colaço",
+      "Querubim Lapa;Manuel Cargaleiro=Cargaleiro;Eduardo Nery;Júlio Resende;Vieira da Silva=Maria Helena Vieira da Silva;Almada Negreiros=Almada;Jorge Barradas;Júlio Pomar;Ana Vidigal;Bela Silva;Joana Vasconcelos",
+      "Gabriel del Barco;António de Oliveira Bernardes;Policarpo de Oliveira Bernardes;Manuel dos Santos;Bartolomeu Antunes;Nicolau de Freitas;Teotónio dos Santos;Valentim de Almeida;António Pereira;Francisco de Matos;Marçal de Matos;Willem van der Kloet;Jan van Oort;Rolando Sá Nogueira=Sá Nogueira;Cecília de Sousa;Menez;Rogério Ribeiro;Pedro Cabrita Reis;Graça Morais;Paula Rego;Pedro Proença;Ivan Chermayeff;Hundertwasser;Abdoulaye Konaté;Errò;Zao Wou-Ki;Luís Noronha da Costa=Noronha da Costa;Jorge Pinheiro",
+      "Mestre P.M.P.=Mestre PMP;Mestre dos Meninos de Palhavã;Luís Ferreira das Tabuletas=Ferreira das Tabuletas=Luís Ferreira;José Maria Pereira Júnior=Pereira Cão;Leopoldo Battistini=Battistini;Ricardo Leone;José António Jorge Pinto;Licínio Pinto;Alice Jorge;Carlos Botelho;Paulo Ferreira;Vhils;Add Fuel",
+      "Francisco Jorge da Costa;Wenceslau Cifka;Silvestre Silvestri",
+    ],
+  },
+  {
+    id: "fabricas-ceramica",
+    nome: "Fábricas de cerâmica e azulejo portuguesas",
+    tema: "azulejo",
+    dificuldade: 3,
+    regra: "Fábricas e oficinas de cerâmica, louça ou azulejo em Portugal, atuais ou históricas. Podes escrever só o nome (ex.: «Sacavém»).",
+    ignorar: ["real fabrica de louca ao", "real fabrica do", "real fabrica de", "fabrica de louca de", "fabrica de louca do", "fabrica de louca da", "fabrica de faiancas", "fabrica de ceramica", "fabrica de", "fabrica do", "fabrica da", "fabrica das", "fabrica dos", "fabrica", "ceramica de", "ceramica do", "ceramica da", "ceramica"],
+    respostas: [
+      "Vista Alegre;Viúva Lamego;Bordallo Pinheiro=Bordalo Pinheiro=Faianças Artísticas Bordallo Pinheiro",
+      "Sant'Anna=Santana;Rato=Real Fábrica do Rato=Real Fábrica de Louça ao Rato;Sacavém=Fábrica de Louça de Sacavém;Devesas;Massarelos;Miragaia;Aleluia;Secla;Costa Verde;SPAL",
+      "Constância;Carvalhinho;Santo António do Vale da Piedade=Vale da Piedade;Desterro;Fonte Nova;Lusitânia;Cavaquinho;Torrinha;Real Fábrica do Juncal=Juncal;Viana=Louça de Viana;Darque;Bandeira;Campos;Viúva Gomes;Recer;Revigrés;Cinca;Margres;Sanitana;Porcel;Valadares;Matceramica",
+      "Senhor do Além;Calçada do Monte",
+      "Cruz de Pau",
+    ],
+  },
+  {
+    id: "lugares-azulejo",
+    nome: "Lugares com azulejos famosos em Portugal",
+    tema: "azulejo",
+    dificuldade: 2,
+    regra: "Edifícios, estações, igrejas, palácios ou espaços públicos em Portugal conhecidos pelos seus azulejos.",
+    exemplo: "A Estação de São Bento, no Porto, é uma resposta comum.",
+    respostas: [
+      "Estação de São Bento=São Bento;Capela das Almas=Capela de Santa Catarina;Museu Nacional do Azulejo=Convento da Madre de Deus=Museu do Azulejo;Palácio Fronteira=Palácio dos Marqueses de Fronteira",
+      "Igreja do Carmo=Igreja do Carmo do Porto;Igreja de Santo Ildefonso=Santo Ildefonso;Palácio Nacional de Sintra=Palácio da Vila;Sé do Porto;Mosteiro de São Vicente de Fora=São Vicente de Fora;Palácio de Queluz=Corredor das Mangas;Quinta da Bacalhôa=Bacalhôa;Estação do Pinhão=Pinhão;Estação de Aveiro;Igreja dos Congregados=Congregados;Fábrica Viúva Lamego;Universidade de Évora=Colégio do Espírito Santo;Metro de Lisboa=Metropolitano de Lisboa",
+      "Igreja de São Lourenço de Almancil=São Lourenço de Almancil;Igreja de São Roque;Convento dos Cardaes;Cervejaria Trindade;Casa do Ferreira das Tabuletas;Estação de Évora;Estação de Vila Franca de Xira;Estação de Santarém;Igreja da Misericórdia de Viana do Castelo;Paço Episcopal de Castelo Branco=Jardim do Paço;Palácio dos Biscainhos;Palácio Pimenta=Museu de Lisboa;Museu de Aveiro=Convento de Jesus;Mosteiro de Tibães;Igreja de São Pedro de Miragaia;Igreja de Nossa Senhora da Pena;Avenida Infante Santo;Painel da Ribeira Negra=Ribeira Negra;Estação do Oriente;Estação da Cidade Universitária",
+      "Igreja da Graça=Convento da Graça;Palácio do Correio-Mor;Quinta dos Azulejos;Quinta de Nossa Senhora da Piedade;Palácio Azurara=Fundação Ricardo Espírito Santo Silva;Santuário do Cabo Espichel=Cabo Espichel;Igreja de Nossa Senhora dos Remédios de Peniche;Mosteiro de Santa Cruz;Sé Velha de Coimbra;Estação de Ovar;Estação da Trofa;Estação de Barcelos;Estação da Régua;Estação de Mangualde;Estação de Vilar Formoso;Estação de Sintra",
+      "Igreja de Marvila;Igreja do Menino Deus;Quinta das Torres;Capela de Santo Alberto=Convento de Santo Alberto;Igreja de Nossa Senhora da Assunção de Elvas;Ermida de Santo Amaro",
+    ],
+  },
+  {
+    id: "convento",
+    nome: "Coisas que encontras num antigo convento",
+    tema: "azulejo",
+    dificuldade: 2,
+    regra: "Espaços, objetos e pessoas de um convento ou mosteiro (o Museu do Azulejo fica no antigo Convento da Madre de Deus).",
+    respostas: [
+      "Claustro;Cela;Capela;Igreja;Freira;Monge;Sino",
+      "Refeitório;Coro;Coro alto;Altar;Sacristia;Púlpito;Órgão;Crucifixo;Cruz;Terço;Rosário;Vela;Oratório;Jardim;Fonte;Poço;Horta;Biblioteca;Cozinha;Hábito;Abadessa;Madre superiora;Frade;Noviça;Cartório;Talha dourada;Azulejos;Retábulo;Pia de água benta;Confessionário;Bíblia",
+      "Sala do capítulo;Dormitório;Locutório;Roda;Grade;Portaria;Cerca;Ermida;Campanário;Torre sineira;Nave;Capela-mor;Coro baixo;Cadeiral;Estante de coro;Missal;Breviário;Livro de horas;Livro de coro;Iluminura;Relicário;Custódia;Cálice;Turíbulo;Incensório;Âmbula;Sacrário;Batistério;Lavabo;Chafariz;Galeria;Arcada;Abóbada;Coluna;Capitel;Tímpano;Pórtico;Escadaria;Cripta;Túmulo;Lápide;Pintura;Imagem de santo;Presépio;Celeiro;Adega;Lagar;Botica;Enfermaria;Hospedaria;Cilício;Disciplina;Véu;Escapulário;Toucado;Sandálias;Prioresa;Prior;Abade;Irmã;Irmão leigo;Capelão;Confessor;Doces conventuais;Hóstia;Pão;Clausura;Silêncio;Oração;Matinas;Vésperas;Completas;Laudes",
+      "Mirante;Torre do relógio;Relógio de sol;Tanque;Lavadouro;Forno;Despensa;Rouparia;Scriptorium;Arquivo;Cartulário;Regra;Constituições;Sineta;Matraca;Grade do coro;Rodeira;Porteira;Mestra de noviças;Despenseira;Celeireiro;Ecónomo;Hebdomadária;Antifonário;Gradual;Saltério;Facistol;Lampadário;Lâmpada do Santíssimo;Frontal de altar;Paramentos;Casula;Estola;Alva;Dalmática;Pluvial;Capa de asperges;Hissope;Caldeirinha;Naveta;Galheteiro;Patena;Corporal;Sanguíneo;Pala;Relíquia;Ex-voto;Registo",
+      "Rodeira-mor;Rala;Grades de ferro;Ralo;Postigo;Mesa do capítulo;Púlpito do refeitório;Lavabo do claustro",
+    ],
+  },
+  {
+    id: "motivos-paineis",
+    nome: "Figuras que aparecem em painéis de azulejo",
+    tema: "azulejo",
+    dificuldade: 2,
+    regra: "Figuras, animais, objetos e cenas representados em azulejos portugueses (painéis ou figura avulsa).",
+    exemplo: "Anjos, caravelas, macacos… num painel de azulejo cabe quase tudo — mas só contam figuras.",
+    respostas: [
+      "Anjo;Santo;Flor;Barco;Pássaro;Peixe;Leão",
+      "Caravela;Navio;Nossa Senhora=Virgem;Cristo;Santo António;São Pedro;Cavaleiro;Cavalo;Cão;Macaco;Veado;Coelho;Pomba;Galo;Pavão;Vaso;Cesto de fruta;Fruta;Uva;Romã;Árvore;Casa;Igreja;Castelo;Moinho;Pescador;Caçador;Soldado;Rei;Rainha;Músico;Dama;Pastor;Ovelha;Borboleta;Golfinho;Sereia;Concha;Querubim;Coroa;Brasão;Cruz;Sol;Lua;Estrela",
+      "Javali;Raposa;Lebre;Urso;Elefante;Rinoceronte;Camelo;Girafa;Tigre;Leopardo;Lobo;Touro;Boi;Cabra;Gato;Rato;Gaivota;Cegonha;Garça;Papagaio;Águia;Coruja;Grifo;Dragão;Unicórnio;Fénix;Tritão;Neptuno;Cupido;Putto;Atlante;Cariátide;Grotesco;Máscara;Mascarão;Cornucópia;Grinalda;Laço;Concha;Albarrada;Jarra;Cesto;Tulipa;Cravo;Rosa;Girassol;Malmequer;Romãzeira;Palmeira;Cipreste;Laranjeira;Limão;Laranja;Pera;Maçã;Cereja;Alcachofra;Camponês;Lavadeira;Aguadeiro;Varina;Peixeira;Vendedor;Ama;Criança;Bailarino;Esgrimista;Mosqueteiro;Arqueiro;Galeão;Nau;Batalha;Caçada;Procissão;Festa;Banquete;Paisagem;Ruínas;Ponte;Chafariz;Fonte;Jardim;Torre;Farol;Mapa;Lisboa;Terramoto",
+      "Hipopótamo;Avestruz;Crocodilo;Cobra;Serpente;Caracol;Lagarto;Sapo;Rã;Abelha;Gafanhoto;Libélula;Escaravelho;Caranguejo;Lagosta;Polvo;Baleia;Cavalo-marinho;Hipocampo;Centauro;Sátiro;Fauno;Harpia;Esfinge;Quimera;Basilisco;Pégaso;Ninfa;Musa;Baco;Apolo;Diana;Vénus;Hércules;Mercúrio;Minerva;Saturno;Cronos;Arcanjo São Miguel;São Jorge;São Francisco;São Jerónimo;São Sebastião;Santa Bárbara;Santa Catarina;Santa Clara;Santa Ana;São José;São João Baptista;Rainha Santa Isabel;Senhor dos Passos;Calvário;Anunciação;Natividade;Adoração dos Magos;Fuga para o Egito;Última Ceia;Pentecostes;Ascensão;Assunção;Árvore de Jessé;Peregrino;Eremita;Frade;Freira;Bispo;Papa;Cardeal;Fidalgo;Embaixador;Turco;Mouro;Índio;Chinês;Arlequim;Palhaço;Equilibrista;Tourada;Toureiro;Forcado;Cocheiro;Liteira;Carruagem;Coche",
+      "Porco-espinho;Tatu;Bicho-preguiça;Zebra;Pelicano;Íbis;Grou;Abetarda;Pintassilgo;Peixe-voador;Mandrágora;Basilisco alado;Anfisbena",
+    ],
+  },
+  {
+    id: "cores",
+    nome: "Cores (e os seus nomes mais finos)",
+    tema: "azulejo",
+    dificuldade: 2,
+    regra: "Nomes de cores e tonalidades em português. Quanto mais precisa a tonalidade, melhor.",
+    exemplo: "«Azul» vale pouco; «azul-cobalto» ou «anil» valem mais.",
+    respostas: [
+      "Azul;Vermelho;Verde;Amarelo;Preto;Branco;Rosa=Cor-de-rosa",
+      "Laranja=Cor de laranja;Roxo;Castanho;Cinzento;Lilás;Violeta;Bege;Dourado;Prateado;Turquesa;Azul-marinho;Bordô=Bordeaux;Creme;Salmão;Coral;Vinho;Encarnado",
+      "Azul-cobalto=Cobalto;Anil;Índigo;Ciano;Azul-celeste=Celeste;Azul-bebé;Azul-petróleo;Azul-turquesa;Azul-ultramarino=Ultramarino;Azul-ferrete;Azul-real;Verde-água;Verde-garrafa;Verde-alface;Verde-azeitona=Verde-oliva;Verde-musgo;Verde-esmeralda=Esmeralda;Verde-tropa;Verde-menta;Verde-lima;Amarelo-torrado;Amarelo-limão;Amarelo-canário;Ocre;Mostarda;Ouro;Cobre;Bronze;Carmim;Escarlate;Grená;Rubi;Púrpura;Magenta;Fúcsia;Ameixa;Beringela;Malva;Lavanda;Caqui;Areia;Marfim;Pérola;Champanhe;Cru;Chocolate;Caramelo;Canela;Avelã;Terracota;Tijolo;Ferrugem;Sépia;Grafite;Antracite;Chumbo;Prata;Cinza;Gelo;Alperce;Pêssego;Framboesa;Cereja;Tomate;Cereja;Sangue de boi;Carvão",
+      "Garança;Vermelhão;Cinábrio;Siena=Terra de Siena;Sombra queimada;Âmbar;Açafrão;Glauco;Garço;Zarco;Cerúleo;Azul da Prússia;Azul-de-Sèvres;Verde-veronese;Verde-paris;Malaquite;Jade;Turmalina;Ametista;Topázio;Ónix;Ébano;Alvaiade;Branco-de-titânio;Amarelo-de-nápoles;Amarelo-de-cádmio;Vermelho-de-cádmio;Laca;Sanguínea;Fulvo;Ruivo;Louro;Baio;Alazão;Pardo;Fusco;Plúmbeo;Opala;Nácar;Madrepérola;Bistre",
+      "Ferrete;Gridelim;Alambreado;Azul de manganês",
+    ],
+  },
+];
