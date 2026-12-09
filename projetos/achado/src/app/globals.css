@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cal: #f6f3ec;        /* cal das paredes */
+  --color-papel: #fffdf8;
+  --color-tinta: #13202a;      /* texto */
+  --color-azul: #137cc0;       /* azul do Museu Nacional do Azulejo */
+  --color-azul-claro: #dcecf7;
+  --color-azul-fundo: #eef5fb;
+  --color-ocre: #d6981c;       /* amarelo de antimónio */
+  --color-ocre-claro: #fbefd2;
+  --color-vinho: #b8322a;      /* vermelho, só para erros */
+  --color-verde: #2f7d4f;      /* verde, só para confirmações discretas */
+  --color-linha: #e3ddd0;
+  --color-suave: #6b7178;
+
+  --font-display: var(--font-fraunces), Georgia, serif;
+  --font-sans: var(--font-instrument), ui-sans-serif, system-ui, sans-serif;
+
+  --animate-virar: virar 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  --animate-subir: subir 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  --animate-abanar: abanar 0.35s ease-in-out;
+  --animate-pulsar: pulsar 1.6s ease-in-out infinite;
+  --animate-brilho: brilho 2.4s ease-in-out infinite;
+
+  @keyframes virar {
+    0% { transform: perspective(600px) rotateY(-90deg) scale(0.8); opacity: 0; }
+    60% { transform: perspective(600px) rotateY(12deg) scale(1.05); opacity: 1; }
+    100% { transform: perspective(600px) rotateY(0) scale(1); }
+  }
+  @keyframes subir {
+    0% { transform: translateY(14px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+  }
+  @keyframes abanar {
+    0%, 100% { transform: translateX(0); }
+    20% { transform: translateX(-7px); }
+    40% { transform: translateX(6px); }
+    60% { transform: translateX(-4px); }
+    80% { transform: translateX(3px); }
+  }
+  @keyframes pulsar {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.04); }
+  }
+  @keyframes brilho {
+    0%, 100% { filter: drop-shadow(0 0 0 rgba(214, 152, 28, 0)); }
+    50% { filter: drop-shadow(0 0 10px rgba(214, 152, 28, 0.65)); }
+  }
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+body {
+  background: var(--color-cal);
+  color: var(--color-tinta);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Fundo de padrão de azulejo, muito discreto */
+.padrao-azulejo {
+  background-color: var(--color-cal);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23137cc0' stroke-opacity='.09' stroke-width='1.2'%3E%3Cpath d='M0 32a32 32 0 0 1 32-32M32 64a32 32 0 0 1 32-32M32 0a32 32 0 0 0 32 32M0 32a32 32 0 0 0 32 32'/%3E%3Crect x='24' y='24' width='16' height='16' transform='rotate(45 32 32)'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Calçada portuguesa: ondas «mar largo» em preto e branco */
+.calcada {
+  height: 18px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='18' viewBox='0 0 72 18'%3E%3Cpath d='M0 9c9 0 9-7 18-7s9 7 18 7 9-7 18-7 9 7 18 7v9H0z' fill='%2313202a'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-size: 72px 18px;
+}
+.calcada-azul {
+  height: 14px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='14' viewBox='0 0 56 14'%3E%3Cpath d='M0 7c7 0 7-5 14-5s7 5 14 5 7-5 14-5 7 5 14 5v7H0z' fill='%23137cc0'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-size: 56px 14px;
+}
+
+.foco:focus-visible {
+  outline: 3px solid var(--color-azul);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@keyframes voar {
+  0% { transform: translate(0, 0) rotate(0) scale(1); opacity: 1; }
+  100% { transform: translate(var(--dx), var(--dy)) rotate(var(--r)) scale(0.4); opacity: 0; }
+}
+.estilhaco { animation: voar 0.9s cubic-bezier(0.15, 0.7, 0.3, 1) forwards; }

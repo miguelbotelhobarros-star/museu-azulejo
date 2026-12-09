@@ -1,0 +1,118 @@
+import type { CategoriaFonte } from "../tipos";
+
+// Níveis: [Comum, Pouco comum, Rara, Muito rara, Extraordinária] — estimativas iniciais.
+
+export const natureza: CategoriaFonte[] = [
+  {
+    id: "peixes-mariscos",
+    nome: "Peixes e mariscos à venda numa lota",
+    tema: "natureza",
+    dificuldade: 2,
+    regra: "Peixes, moluscos e crustáceos comestíveis, pelo nome usado em Portugal.",
+    respostas: [
+      "Sardinha;Bacalhau;Polvo;Camarão;Pescada;Dourada;Robalo",
+      "Carapau;Atum;Salmão;Lula;Choco;Amêijoa;Mexilhão;Ostra;Lagosta;Sapateira;Santola;Lavagante;Gamba;Lagostim;Percebe;Linguado;Peixe-espada;Peixe-espada-preto;Cavala;Biqueirão;Tamboril;Raia;Cherne;Garoupa;Pargo;Sargo;Truta;Enguia;Lampreia;Sável;Berbigão;Conquilha;Lingueirão;Navalheira;Safio;Congro;Pregado;Imperador;Salmonete;Faneca;Petinga;Carapau-negrão",
+      "Abrótea;Besugo;Bica;Boga;Breca;Cação;Cantarilho;Chaputa;Corvina;Dourada-legítima;Espadarte;Galo;Peixe-galo;Goraz;Juliana;Pescada-marmota=Marmota;Pata-roxa;Peixe-aranha;Peixe-porco;Rodovalho;Ruivo;Sarda;Serra;Solha;Tainha;Fataça;Muge;Xaréu;Charroco;Cabra;Moreia;Mero;Badejo;Bodião;Abrótea-do-alto;Arenque;Biqueirão;Anchova;Enchova;Anchova-do-Algarve;Pampo;Lírio;Charuteiro;Bonito;Gaiado;Voador;Albacora;Patudo;Rabilo;Atum-rabilho;Lagostim-do-rio;Lagosta-da-pedra;Cavaco;Burrié;Búzio;Lapa;Ouriço-do-mar;Ouriço;Vieira;Mexilhão-de-rocha;Amêijoa-boa;Amêijoa-japonesa;Amêijoa-macha;Pé-de-burro;Longueirão;Ostra-portuguesa;Polvo-do-alto;Lula-gigante;Pota;Chopo;Choquinhos;Camarão-tigre;Camarão-da-costa;Camarão-de-Espinho;Carabineiro;Quisquilha;Caranguejo;Caranguejo-verde;Navalha;Cabeçudo;Escamuda",
+      "Peixe-lua;Peixe-pau;Peixe-rei;Peixe-agulha;Agulha;Agulhão;Mareta;Ferreira;Salema;Choupa;Dentão;Pargo-legítimo;Capatão;Mucharra;Judeu;Tremelga;Uge;Ratão;Pimpão;Sarda-espanhola;Sardinela;Espadilha;Peixe-sapo;Rascasso;Requeime;Vermelho;Galo-negro;Peixe-relógio;Olho-de-vidro;Bacalhau-do-Pacífico;Escolar;Peixe-manteiga;Lírio;Lúcio;Achigã;Barbo;Bordalo;Escalo;Carpa;Pimpão;Sável-do-Tejo;Savelha;Meixão",
+      "Cracas;Lapa-mansa;Lapa-burra",
+    ],
+  },
+  {
+    id: "arvores",
+    nome: "Árvores",
+    tema: "natureza",
+    dificuldade: 2,
+    regra: "Espécies de árvores (nome comum em português). Arbustos e ervas não contam.",
+    respostas: [
+      "Pinheiro;Sobreiro;Oliveira;Carvalho;Eucalipto;Castanheiro",
+      "Azinheira;Laranjeira;Limoeiro;Macieira;Pereira;Figueira;Cerejeira;Amendoeira;Nogueira;Choupo;Plátano;Salgueiro;Freixo;Cedro;Cipreste;Abeto;Palmeira;Acácia;Tília;Bétula;Faia;Medronheiro;Alfarrobeira;Pessegueiro;Ameixoeira;Jacarandá;Magnólia;Loureiro;Amieiro;Ulmeiro;Olmo;Pinheiro-manso;Pinheiro-bravo;Carvalho-alvarinho;Carvalho-negral;Plátano-bastardo;Tuia;Teixo;Ácer;Bordo;Castanheiro-da-índia;Baobá;Sequoia;Cacaueiro;Cafeeiro;Bananeira;Coqueiro",
+      "Carvalho-cerquinho;Carvalho-português;Carvalho-roble;Carvalho-americano;Carrasqueiro;Zambujeiro;Pilriteiro;Sabugueiro;Aveleira;Marmeleiro;Nespereira;Dióspireiro;Romãzeira;Tangerineira;Damasqueiro;Ginjeira;Abacateiro;Mangueira;Amoreira;Pinheiro-silvestre;Pinheiro-larício;Pinheiro-de-alepo;Pinheiro-negro;Pinheiro-de-Monterey;Pinheiro-insigne;Larício;Pseudotsuga;Abeto-de-Douglas;Cedro-do-Atlas;Cedro-do-Líbano;Cedro-do-Buçaco;Cipreste-do-Buçaco;Cipreste-italiano;Criptoméria;Araucária;Ginkgo;Magnólia-sempre-verde;Tulipeiro;Liquidâmbar;Catalpa;Paulównia;Ailanto;Árvore-do-céu;Robínia;Falsa-acácia;Mimosa;Acácia-austrália;Olaia;Árvore-de-judas;Lódão;Lódão-bastardo;Alfeneiro;Pau-ferro;Pau-brasil;Mogno;Teca;Ébano;Sândalo;Cânfora;Caneleira;Dragoeiro;Til;Vinhático;Barbusano;Loureiro-da-madeira;Faia-das-ilhas;Pau-branco;Folhado;Azevinho;Sorveira;Tramazeira;Cerejeira-brava;Azereiro;Azinho;Pereira-brava;Macieira-brava;Bordo-comum;Plátano-oriental;Choupo-negro;Choupo-branco;Álamo;Salgueiro-chorão;Vimeiro;Borrazeira;Freixo-de-folha-estreita;Lentisco;Aroeira;Tamargueira;Tamariz;Figueira-da-índia;Ficus;Árvore-da-borracha;Jacarandá-mimoso;Tipuana;Grevílea;Bela-sombra;Embondeiro;Eucalipto-azul;Palmeira-das-canárias;Palmeira-anã;Palmeira-de-leque;Washingtónia;Tamareira",
+      "Carvalho-de-Monchique;Medronheiro-da-Madeira;Uveira-da-serra;Sanguinho;Sanguinho-das-sebes;Ameixieira-de-espinho;Abrunheiro;Abrunheiro-bravo;Azevinho-dos-Açores;Cedro-do-mato;Ginjeira-brava;Teixo-dos-Açores;Faia-da-terra;Pau-de-sangue;Sabina;Sabina-das-praias;Zimbro;Piorro;Gilbardeira;Lodoeiro;Celtis;Nyssa;Metasequoia;Taxódio;Cipreste-calvo;Cunninghamia;Wollemia;Árvore-do-sebo;Sapindo;Cinamomo;Mélia",
+      "Ulmeiro-de-montanha",
+    ],
+  },
+  {
+    id: "aves",
+    nome: "Aves que se podem ver em Portugal",
+    tema: "natureza",
+    dificuldade: 2,
+    regra: "Aves selvagens ou domésticas que se observam em Portugal (continente, Açores e Madeira).",
+    respostas: [
+      "Gaivota;Pombo;Pardal;Andorinha;Cegonha;Melro",
+      "Águia;Falcão;Coruja;Mocho;Corvo;Gralha;Pega;Gaio;Pisco;Chapim;Pintassilgo;Verdilhão;Canário;Rouxinol;Cotovia;Estorninho;Poupa;Pica-pau;Cuco;Rola;Perdiz;Codorniz;Faisão;Pato;Ganso;Cisne;Garça;Flamingo;Cormorão;Corvo-marinho;Abutre;Grifo;Milhafre;Peneireiro;Gavião;Bufo;Coruja-das-torres;Galinha;Galo;Peru;Pavão;Papagaio;Periquito",
+      "Águia-real;Águia-imperial;Águia-de-bonelli;Águia-cobreira;Águia-calçada;Águia-pesqueira;Abutre-preto;Britango;Abutre-do-egito;Grifo-comum;Tartaranhão;Milhafre-preto;Milhafre-real;Falcão-peregrino;Ógea;Esmerilhão;Francelho;Peneireiro-cinzento;Mocho-galego;Mocho-d'orelhas;Corujão;Noitibó;Andorinhão;Guarda-rios;Abelharuco;Rolieiro;Pica-pau-malhado;Pica-pau-verde;Peto;Torcicolo;Picanço;Picanço-real;Cartaxo;Rabirruivo;Chasco;Tordo;Tordeia;Toutinegra;Felosa;Estrelinha;Carriça;Trepadeira;Chapim-real;Chapim-azul;Chapim-carvoeiro;Chapim-rabilongo;Pisco-de-peito-ruivo;Rouxinol-bravo;Rouxinol-do-mato;Alvéola;Petinha;Laverca;Calhandra;Calhandrinha;Cotovia-de-poupa;Trigueirão;Escrevedeira;Tentilhão;Lugre;Pintarroxo;Milheirinha;Dom-fafe;Bico-grossudo;Pardal-montês;Estorninho-preto;Papa-figos;Gralha-preta;Gralha-de-nuca-cinzenta;Gralha-de-bico-vermelho;Corvo-comum;Charneco;Abetarda;Sisão;Alcaravão;Cortiçol;Ganga;Grou;Cegonha-preta;Colhereiro;Íbis-preta;Garça-real;Garça-branca;Garçote;Goraz;Papa-ratos;Carraceiro;Abetouro;Pernilongo;Alfaiate;Borrelho;Tarambola;Abibe;Maçarico;Fuselo;Perna-vermelha;Pilrito;Rola-do-mar;Narceja;Galinhola;Galeirão;Galinha-d'água;Caimão;Frango-d'água;Pato-real;Marreco;Frisada;Zarro;Mergulhão;Merganso;Alcatraz;Ganso-patola;Pardela;Painho;Andorinha-do-mar;Garajau;Gaivota-de-patas-amarelas;Gaivota-d'asa-escura;Guincho;Moleiro;Torda-mergulheira;Airo;Papagaio-do-mar;Pombo-torcaz;Pombo-bravo;Rola-turca;Rola-brava;Periquito-de-colar;Bico-de-lacre;Bispo",
+      "Priolo;Tentilhão-da-Madeira;Bisbis;Pombo-trocaz;Freira-da-Madeira;Freira-do-Bugio;Painho-de-monteiro;Estapagado;Garajau-rosado;Águia-de-asa-redonda;Bútio;Tartaranhão-caçador;Tartaranhão-cinzento;Tartaranhão-ruivo-dos-pauis;Bufo-real;Coruja-do-mato;Mocho-pequeno;Noitibó-de-nuca-vermelha;Andorinhão-real;Andorinhão-pálido;Andorinha-das-rochas;Andorinha-dáurica;Andorinha-das-chaminés;Andorinha-dos-beirais;Andorinha-das-barreiras;Rouxinol-dos-caniços;Rouxinol-grande-dos-caniços;Fuinha-dos-juncos;Felosa-poliglota;Toutinegra-de-cabeça-preta;Toutinegra-de-barrete;Toutinegra-do-mato;Toutinegra-carrasqueira;Felosinha;Ferreirinha;Melro-d'água;Melro-azul;Melro-das-rochas;Chasco-ruivo;Chasco-preto;Cartaxo-nortenho;Papa-moscas;Papa-moscas-cinzento;Taralhão;Trepadeira-azul;Trepadeira-comum;Chapim-de-poupa;Pega-azul;Gaio-azul;Tordo-zornal;Tordo-ruivo;Tordo-músico;Picanço-barreteiro;Picanço-de-dorso-ruivo;Escrevedeira-de-garganta-preta;Sombria;Cia;Trigueiro;Chamariz;Serzino;Lugre;Pintassilgo-verde;Cruza-bico;Pardal-francês;Pardal-espanhol;Bico-de-lacre-comum;Rabijunco;Calcamar;Alma-negra",
+      "Escrevedeira-amarela;Petinha-dos-prados;Felosa-ibérica;Felosa-de-Bonelli;Corre-caminhos;Pato-de-bico-vermelho;Camão",
+    ],
+  },
+  {
+    id: "frutos",
+    nome: "Frutos",
+    tema: "natureza",
+    dificuldade: 1,
+    regra: "Frutos comestíveis (frescos ou secos), pelo nome usado em Portugal.",
+    respostas: [
+      "Maçã;Banana;Laranja;Pera;Morango;Uva;Melancia;Melão",
+      "Ananás;Manga;Pêssego;Ameixa;Cereja;Figo;Limão;Tangerina;Clementina;Lima;Toranja;Framboesa;Mirtilo;Amora;Groselha;Romã;Dióspiro;Nêspera;Marmelo;Alperce;Damasco;Abacate;Coco;Papaia;Maracujá;Lichia;Castanha;Noz;Amêndoa;Avelã;Pinhão;Tâmara;Goiaba;Anona;Medronho;Nectarina;Fruta-pão;Banana-da-madeira;Ginja;Pistácio;Caju;Amendoim",
+      "Carambola;Pitaia;Fruta-dragão;Physalis=Fisális;Tamarilho;Feijoa;Kumquat;Lima-da-pérsia;Bergamota;Cidra;Pomelo;Jaca;Mangostão;Rambutão;Longan;Durião;Sapoti;Graviola;Pitanga;Jabuticaba;Açaí;Cupuaçu;Guaraná;Acerola;Tamarindo;Lúcuma;Cherimoia;Abrunho;Mirabela;Rainha-cláudia;Pilrito;Alfarroba;Bolota;Medronho;Uva-espim;Arando;Uva-passa;Passa;Sultana;Corinto;Figo-da-índia;Figo-de-pita;Tâmara medjool;Pera-abacate;Pera rocha;Maçã reineta;Maçã bravo de esmolfe;Maçã golden;Maçã fuji;Maçã gala;Maçã granny smith;Maçã starking;Laranja-da-baía;Laranja-de-umbigo;Laranja-sanguínea;Laranja-amarga;Laranja-azeda;Toranja-rosa;Ameixa-rainha-cláudia;Ameixa-d'elvas;Ameixa-de-Elvas;Ginja-de-Óbidos;Cereja-do-Fundão;Pêssego-careca;Paraguaio;Melão-casca-de-carvalho;Meloa;Melão-branco;Melão-tendral;Melancia-amarela;Castanha-do-pará;Noz-pecã;Noz-macadâmia;Macadâmia;Pinhão-manso;Bagas de goji;Goji;Sabugueiro;Amora-silvestre;Framboesa-amarela;Groselha-negra;Cassis;Uva-crispa",
+      "Maracujá-banana;Anona-da-madeira;Tabaibo;Pitanga-da-madeira;Araçá;Uveira;Uva-da-serra;Camarinha;Camarinheira;Medronho-da-serra;Azarola;Sorva;Nêspera-europeia;Nêspera-do-japão;Dióspiro-chocolate;Dióspiro-mole;Banana-prata;Banana-anã;Banana-pão;Plátano;Kiwano;Pepino-doce;Pepino-melão;Melão-cantalupo;Chuchu;Fruta-do-conde;Sapota;Mamey;Salak;Carambola-amarela;Romã-doce",
+      "Abrunho-bravo;Azereira;Mostajo;Lodão;Murta;Baga de murta",
+    ],
+  },
+  {
+    id: "legumes",
+    nome: "Legumes e hortaliças",
+    tema: "natureza",
+    dificuldade: 1,
+    regra: "Legumes, hortaliças, tubérculos e leguminosas, pelo nome usado em Portugal.",
+    respostas: [
+      "Batata;Cenoura;Tomate;Cebola;Alface;Couve",
+      "Alho;Pimento;Pepino;Curgete;Beringela;Abóbora;Brócolos;Couve-flor;Espinafres;Feijão-verde;Ervilhas;Favas;Grão;Feijão;Lentilhas;Milho;Nabo;Rabanete;Beterraba;Aipo;Agrião;Rúcula;Couve-galega;Couve-lombarda;Couve-coração;Couve-roxa;Couve-de-bruxelas;Grelos;Nabiças;Batata-doce;Espargos;Cogumelos;Alcachofra;Funcho;Chuchu",
+      "Couve-portuguesa;Couve-tronchuda;Couve-penca;Couve-chinesa;Pak choi;Couve-rábano;Couve-nabo;Rutabaga;Pastinaca;Cherovia;Salsifis;Tupinambo;Inhame;Mandioca;Cebolinho;Cebolo;Chalota;Cebola-roxa;Alho-porro;Acelga;Bertalha;Beldroegas;Catacuzes;Labaças;Saramagos;Azedas;Urtigas;Endívia;Chicória;Escarola;Alface-romana;Alface-frisada;Alface-iceberg;Canónigos;Agrião-de-água;Mostarda;Couve-kale=Kale;Feijão-frade;Feijão-manteiga;Feijão-catarino;Feijão-encarnado;Feijão-preto;Feijão-branco;Feijoca;Tremoço;Chícharo;Ervilha-de-quebrar;Ervilha-torta;Fava-rica;Grão-de-bico;Soja;Lentilha-vermelha;Quiabo;Abóbora-menina;Abóbora-porqueira;Abóbora-manteiga;Abóbora-hokkaido;Gila;Chila;Pimento-padrón;Malagueta;Piripiri;Jalapeño;Rabanete-preto;Daikon;Gengibre;Curcuma;Rebentos de soja;Rebentos de bambu;Palmito;Cardo;Tomate-chucha;Tomate-coração-de-boi;Tomate-cereja;Tomate-rama",
+      "Feijão-azuki;Feijão-mungo;Fava-de-cavalo;Tremoço-doce;Ervilhaca;Chícharo-miúdo;Tortulho;Míscaro;Silarca;Cantarelo;Boleto;Tortulhos;Grelos de nabo;Grelos de couve;Rebentos de couve;Espargo-bravo;Espargos bravos;Tengarrinhas;Erva-moira;Mastruço;Agriões bravos;Labaça;Rábano;Raiz-forte;Wasabi;Aipo-rábano;Funcho-bravo;Alho-silvestre;Alho-bravo;Cebolinho-francês",
+      "",
+    ],
+  },
+  {
+    id: "ervas-especiarias",
+    nome: "Ervas aromáticas e especiarias",
+    tema: "natureza",
+    dificuldade: 2,
+    regra: "Ervas aromáticas, especiarias e condimentos de origem vegetal (sal não conta).",
+    respostas: [
+      "Salsa;Coentros;Pimenta;Louro;Alecrim;Canela",
+      "Oregãos;Tomilho;Manjericão;Hortelã;Poejo;Cominhos;Colorau;Paprica;Piri-piri;Malagueta;Noz-moscada;Cravinho;Caril;Açafrão;Gengibre;Cebolinho;Endro;Estragão;Salva;Erva-doce;Funcho;Anis;Anis-estrelado;Baunilha;Cardamomo;Curcuma=Açafrão-da-índia;Alho em pó;Mostarda;Sésamo;Hortelã-pimenta;Lúcia-lima;Cidreira;Erva-príncipe",
+      "Segurelha;Manjerona;Cerefólio;Levístico;Arruda;Cominho-preto;Pimenta-preta;Pimenta-branca;Pimenta-rosa;Pimenta-verde;Pimenta-da-jamaica;Pimenta-de-caiena;Pimenta-de-Sichuan;Feno-grego;Assa-fétida;Sumagre;Zaatar;Garam masala;Ras el hanout;Cinco especiarias;Pimentão-doce;Pimentão;Massa de pimentão;Raiz de gengibre;Erva-cidreira;Erva-de-Santa-Maria;Mentrasto;Rosmaninho;Murta;Tomilho-limão;Alecrim-do-norte;Orégão;Coentro;Sementes de coentro;Sementes de funcho;Sementes de mostarda;Sementes de papoila;Papoila;Alcaravia;Cominho-dos-prados;Bagas de zimbro;Zimbro;Galanga;Capim-limão;Folhas de lima kaffir;Tamarindo;Wasabi;Rábano;Raiz-forte;Cebola em pó;Louro-da-índia;Pimenta-longa;Cubeba;Macis;Flor de noz-moscada;Flor de sal",
+      "Poejo-do-Alentejo;Hortelã-da-ribeira;Hortelã-brava;Mentastro;Tomilho-bela-luz;Bela-luz;Erva-ulmeira;Erva-luísa;Sálvia;Hissopo;Nêveda;Erva-gateira;Alfavaca;Alfavaca-de-cobra;Atanásia;Malagueta-de-Guiné;Grãos-do-paraíso;Pimenta-da-guiné;Açafroa;Cártamo;Alcaçuz;Angélica;Ruibarbo",
+      "Erva-de-Nossa-Senhora;Losna;Absinto;Funcho-marinho;Perrexil;Salicórnia",
+    ],
+  },
+  {
+    id: "caes",
+    nome: "Raças de cães",
+    tema: "natureza",
+    dificuldade: 2,
+    regra: "Raças de cães reconhecidas. As raças portuguesas valem muito!",
+    respostas: [
+      "Pastor alemão;Labrador;Golden retriever;Caniche;Chihuahua;Bulldog",
+      "Husky=Husky siberiano;Dálmata;Boxer;Beagle;Rottweiler;Dobermann;Yorkshire terrier=Yorkie;Pug;Teckel=Salsicha;Border collie;Pastor belga;São Bernardo;Serra da Estrela=Cão da Serra da Estrela;Cão de água português=Cão de água;Podengo=Podengo português;Rafeiro do Alentejo;Bulldog francês;Bulldog inglês;Galgo;Shih tzu;Maltês;Pitbull;Akita;Chow chow;Cocker spaniel;Collie;Pinscher;Schnauzer;Jack Russell=Jack Russell terrier;Bichon;Lulu da Pomerânia=Spitz;Bull terrier",
+      "Cão de Castro Laboreiro=Castro Laboreiro;Perdigueiro português;Cão da Serra de Aires=Serra de Aires;Barbado da Terceira;Cão de fila de São Miguel=Fila de São Miguel;Cão do Barrocal Algarvio=Barrocal Algarvio;Cão de gado transmontano=Gado transmontano;Basset hound;Bloodhound=Cão de Santo Humberto;Weimaraner;Braco alemão;Braco húngaro=Vizsla;Pointer;Setter irlandês;Setter inglês;Springer spaniel;Cavalier King Charles=Cavalier King Charles spaniel;King Charles;Papillon;Pequinês;Lhasa apso;Bichon frisé;Bichon havanês;Coton de Tuléar;West highland white terrier=Westie;Scottish terrier;Fox terrier;Airedale terrier;Staffordshire bull terrier;American Staffordshire terrier;Boston terrier;Shar pei;Shiba inu;Samoiedo;Malamute do Alasca=Malamute;Terra Nova;Bernese=Boieiro de Berna;Mastim;Mastim napolitano;Mastim inglês;Mastim espanhol;Cane corso;Dogue alemão=Grand Danois;Dogue de Bordéus;Rhodesian ridgeback=Leão da Rodésia;Basenji;Whippet;Galgo afegão;Galgo inglês=Greyhound;Galgo espanhol;Borzoi;Saluki;Pastor australiano;Pastor de Shetland;Corgi;Old English sheepdog=Bobtail;Bearded collie;Pastor de Brie;Pastor dos Pirenéus;Montanha dos Pirenéus;Leonberger;Hovawart;Schnauzer gigante;Schnauzer miniatura;Pinscher miniatura;Spitz alemão;Keeshond;Cão de crista chinês;Xoloitzcuintle;Galgo italiano=Piccolo levriero italiano",
+      "Podengo pequeno;Podengo médio;Podengo grande;Podengo português de pelo cerdoso;Pastor holandês;Pastor de Beauce;Pastor da Ásia Central;Pastor do Cáucaso;Kangal;Akbash;Kuvasz;Komondor;Puli;Pumi;Mudi;Lagotto romagnolo;Spinone italiano;Bracco italiano;Cirneco do Etna;Podenco ibicenco;Podenco canario;Perdiguero de Burgos;Braco francês;Epagneul bretão;Grifo korthals;Drahthaar;Kurzhaar;Munsterlander;Clumber spaniel;Sussex spaniel;Field spaniel;Irish water spaniel;Chesapeake bay retriever;Flat-coated retriever;Curly-coated retriever;Nova Scotia duck tolling retriever;Bedlington terrier;Dandie Dinmont terrier;Kerry blue terrier;Soft-coated wheaten terrier;Norfolk terrier;Norwich terrier;Cairn terrier;Skye terrier;Sealyham terrier;Lakeland terrier;Welsh terrier;Manchester terrier;Parson Russell terrier;Affenpinscher;Grifo de Bruxelas;Schipperke;Terrier tibetano;Spaniel tibetano;Chin japonês;Tosa;Jindo;Thai ridgeback;Azawakh;Sloughi;Pharaoh hound=Cão do faraó;Ibizan hound",
+      "Otterhound;Catahoula;Mastim do Tibete",
+    ],
+  },
+  {
+    id: "animais-selvagens-pt",
+    nome: "Animais selvagens da fauna portuguesa",
+    tema: "natureza",
+    dificuldade: 2,
+    regra: "Mamíferos, répteis, anfíbios e insetos que vivem em liberdade em Portugal (aves têm categoria própria, mas contam).",
+    respostas: [
+      "Lince ibérico=Lince;Lobo=Lobo ibérico;Javali;Raposa;Veado;Coelho",
+      "Lebre;Texugo;Ouriço-cacheiro=Ouriço;Esquilo;Corço;Gamo;Lontra;Doninha;Fuinha;Geneta;Saca-rabos;Toupeira;Morcego;Rato;Ratazana;Musaranho;Cobra;Víbora;Lagarto;Lagartixa;Osga;Sardão;Camaleão;Cágado;Tartaruga;Sapo;Rã;Salamandra;Tritão;Golfinho;Baleia;Roaz;Cabra-montês;Garrano;Águia;Cegonha;Abelha;Borboleta;Joaninha;Formiga;Escaravelho;Libélula;Gafanhoto;Cigarra;Grilo;Louva-a-deus;Aranha;Escorpião;Lesma;Caracol",
+      "Gato-bravo;Toirão;Arminho;Marta;Rato-de-cabrera;Toupeira-de-água;Desmão;Rato-cego;Arganaz;Leirão;Ratinho-do-campo;Rato-do-campo;Rato-de-água;Coelho-bravo;Lebre-ibérica;Morcego-de-ferradura;Morcego-arborícola;Morcego-anão;Morcego-rabudo;Cobra-de-escada;Cobra-rateira;Cobra-de-ferradura;Cobra-de-água;Cobra-de-capuz;Cobra-lisa;Licranço;Cobra-cega;Víbora-cornuda;Víbora-de-seoane;Lagarto-de-água;Lagartixa-do-mato;Lagartixa-de-dedos-denteados;Sardão-ibérico;Cágado-de-carapaça-estriada;Cágado-mediterrânico;Tartaruga-comum;Tartaruga-de-couro;Salamandra-de-pintas-amarelas;Salamandra-lusitânica;Tritão-de-ventre-laranja;Tritão-marmorado;Sapo-comum;Sapo-corredor;Sapo-parteiro;Sapinho-de-verrugas-verdes;Rela;Rã-verde;Rã-ibérica;Rã-de-focinho-pontiagudo;Boto;Toninha;Golfinho-comum;Roaz-corvineiro;Orca;Cachalote;Baleia-comum;Baleia-azul;Baleia-de-bossa;Baleia-piloto;Foca;Lobo-marinho=Foca-monge;Tartaruga-careta;Cavalo-marinho;Mosca;Mosquito;Vespa;Vespa-asiática;Zangão;Abelhão;Traça;Bicho-da-seda;Pirilampo;Vaga-lume;Carocha;Vaca-loura;Escaravelho-rinoceronte;Barata;Bicho-de-conta;Centopeia;Lacrau;Tarântula;Viúva-negra;Carraça",
+      "Cabra-do-gerês;Cabra-brava;Muflão;Veado-vermelho;Gato-montês;Ginete;Lontra-europeia;Furão;Musaranho-de-dentes-brancos;Musaranho-anão;Morcego-de-peluche;Morcego-negro;Morcego-orelhudo;Morcego-hortelão;Rato-dos-pomares;Esquilo-vermelho;Rato-espinhoso;Lagartixa-de-Bocage;Lagartixa-de-Carbonell;Lagartixa-da-madeira;Lagartixa-ibérica;Cobra-de-pernas-tridáctila;Fura-pastos;Salamandra-de-costelas-salientes;Tritão-palmado;Tritão-de-crista;Sapo-de-unha-negra;Rã-de-unhas;Lesma-do-gerês;Borboleta-cauda-de-andorinha;Pavão-diurno;Borboleta-monarca;Esfinge-colibri;Mariposa-imperial;Vaca-loura-gigante;Libelinha;Escorpião-amarelo;Aranha-lobo;Aranha-vespa;Louva-a-deus-europeu",
+      "Desmão-ibérico;Morcego-de-Bechstein;Morcego-lanudo",
+    ],
+  },
+];
